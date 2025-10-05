@@ -189,4 +189,4 @@ Ensure the following environment variables are set in production:
 
 ## 👨‍💻 Author
 
-Rayhan Hosen
+Rayhan Hosen - https://linkedin.com/in/rayhan-hosen/
